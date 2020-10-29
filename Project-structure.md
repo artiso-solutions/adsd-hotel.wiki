@@ -1,9 +1,9 @@
 In one of our meetings we discussed the file and folder structure for this repository and settled on the following approach:
 
+```
 docs/
 | how-to-run.md
 | requirements.md
-| ...
 
 assets/
 | images/
@@ -20,13 +20,11 @@ services/
 | | | api
 | | | events
 | | | commands
-| | | ...
 | | tests/
 | | | ambassador.tests/
-| | | ...
 | green/
-| ...
 | tye.yaml
 
 LICENSE
 README.md
+```
