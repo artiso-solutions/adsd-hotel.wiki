@@ -15,7 +15,7 @@ Use a wrapper response with `Result` and `Error` properties.
 _Proposal_: provide (NServiceBus) extensions so that both the result and an error can be sent/received:
 ```csharp
 var (result, error) = await client.Request(new FooRequest());
-// Request is an extension method that subscribes to two temp queues: one for the result, the other one for the error
+// Request is an extension method that subscribes to two temp queues: one for the result, one for the error
 
 // API
 context.ReplyWithError(new Error());
