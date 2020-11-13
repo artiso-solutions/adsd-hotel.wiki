@@ -1,5 +1,13 @@
 # November 13th, 2020
 
+## Data ownership ([discussion](https://github.com/artiso-solutions/adsd-hotel/discussions/39))
+The services are responsible to store booking related data: they shouldn't be just catalogs of data.<br/>
+By design each service is the source of truth of its domain, and the logic related to it.
+
+## Project Design Documentation
+Provide documentation regarding the the development process, and design principles in order to explaining the reasoning behind the initiative. With this intent the project documentation will be updated with notes about different topics like: the vision, SOA theory, solution diagrams.
+
+___
 
 # November 3rd, 2020
 
