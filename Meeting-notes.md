@@ -1,3 +1,16 @@
+# November 17th, 2020
+
+## .Net5
+All .Net projects has to be converted to .Net5.
+
+## Choose features over compatibility
+Choose features over compatibility (e.g. no netstandard, configureawait only in libs)
+
+## Events' schemas
+Every service in the system must define its own event schema, to be used.
+
+___
+
 # November 13th, 2020
 
 ## Data ownership ([discussion](https://github.com/artiso-solutions/adsd-hotel/discussions/39))
