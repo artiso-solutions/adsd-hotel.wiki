@@ -11,7 +11,7 @@ Every service in the system must define its own event schema, to be used.
 
 ___
 
-# November 13th, 2020
+# November 10th, 2020
 
 ## Data ownership ([discussion](https://github.com/artiso-solutions/adsd-hotel/discussions/39))
 The services are responsible to store booking related data: they shouldn't be just catalogs of data.<br/>
