@@ -1,7 +1,20 @@
+# November 24th, 2020
+
+## Documentation
+
+We are going to evaluate different options to create diagrams from code. https://structurizr.com/ looks really nice, we can create a model in C# there and generate different diagrams from the same model, so we don't have to change all diagrams when some things change. 
+When we have a running system, it may be possible to use ServiceControl/ServiceInsights from Particular.
+
+## Technology
+
+Once we have a working solution on the .Net Stack, we try to replace/extend some of the services with other platforms like python or java.
+
+___
+
 # November 17th, 2020
 
 ## .Net5
-All .Net projects has to be converted to .Net5.
+All .Net projects have to be converted to .Net5.
 
 ## Choose features over compatibility
 Choose features over compatibility (e.g. no netstandard, configureawait only in libs)
